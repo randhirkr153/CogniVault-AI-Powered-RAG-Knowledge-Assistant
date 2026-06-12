@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+streamlit
+chromadb
+sentence-transformers
+pypdf
+python-docx
+python-jose[cryptography]
+python-multipart
+beautifulsoup4
+requests
+email-validator
+
